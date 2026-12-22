@@ -75,4 +75,8 @@ Il programma ha una guida integrata: in ogni pagina il pulsante **Guida**, accan
 
 ## Supporto
 
-Per assistenza tecnica contattare il fornitore dell'applicativo.
+Per informazioni e assistenza tecnica vedi la sezione Contatti qui sotto.
+
+## Contatti
+
+Per informazioni sul gestionale o per assistenza scrivi a [mantellogioele@gmail.com](mailto:mantellogioele@gmail.com).
